@@ -20,12 +20,7 @@ Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on
 
 **New in 1.2:** a barbecue planner for how much meat to buy, travel mode for what to ask for abroad, and side-by-side cut comparisons, even across countries.
 
-<a href="https://apps.apple.com/us/app/meatlas/id6838325387">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/white/en-us?size=250x83">
-    <img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" height="44" alt="Download Meatlas on the App Store">
-  </picture>
-</a>
+<a href="https://apps.apple.com/us/app/meatlas/id6838325387"><img src="assets/meatlas/app-store-badge.png" height="44" alt="Download Meatlas on the App Store"></a>
 
 ### [Jiggle](https://github.com/felipevlourenco/jiggle)
 
