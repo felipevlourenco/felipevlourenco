@@ -7,7 +7,7 @@ I'm a frontend engineer in Haarlem, originally from Brazil. I've built web and m
 
 [LinkedIn](https://www.linkedin.com/in/felipe-villela-lourenco) &nbsp;&nbsp; [Tintora on npm](https://www.npmjs.com/package/tintora) &nbsp;&nbsp; [Jiggle](https://felipevlourenco.github.io/jiggle/)
 
-## Latest build
+## 🚀 Shipped
 
 ### [Jiggle](https://github.com/felipevlourenco/jiggle)
 
@@ -22,7 +22,7 @@ Rearrange your iPhone or iPad home screen from your Mac. Jiggle shows a live pre
 
 [Website](https://felipevlourenco.github.io/jiggle/) &nbsp;&nbsp; [Download](https://github.com/felipevlourenco/jiggle/releases/latest)
 
-## Component libraries
+## 📦 Component libraries
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ A lightweight, glassy, dark-first React component library. Accessible by default
 </tr>
 </table>
 
-## VS Code extensions
+## 🧩 VS Code extensions
 
 Four small extensions for frontend work, all about seeing what's behind a name without leaving the file.
 
@@ -116,17 +116,89 @@ Four small extensions for frontend work, all about seeing what's behind a name w
 </tr>
 </table>
 
-## Smaller builds
+## 🧪 Smaller builds
 
 - **[Funda listing app](https://github.com/felipevlourenco/funda-listing-app)**: homes for sale with photo carousels and maps, in Nuxt 4 with a server-side API proxy. [Live demo](https://funda-listing-app.vercel.app/)
 - **[NASA Scout](https://github.com/felipevlourenco/nasa-angular)**: a near-Earth-object table and contact form in Angular with signals, AG Grid and PrimeNG.
 - **[React Native playground](https://github.com/felipevlourenco/react-native-playground)**: Expo SDK 57 with Expo Router, Reanimated 4 and the React Compiler.
 
-## What I work with
+## 🧰 Toolbox
 
-TypeScript, React, Next.js and React Native (Expo) every day. Storybook, design tokens and accessible component APIs for design systems. Vitest and Playwright for tests. Electron and the VS Code extension API for tools. Vue, Nuxt and Angular when the project calls for them.
+**Web**
 
-<br>
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" height="28">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="28">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" height="28">
+  <img src="https://img.shields.io/badge/Vue-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue" height="28">
+  <img src="https://img.shields.io/badge/Nuxt-020420?style=flat-square&logo=nuxt&logoColor=00DC82" alt="Nuxt" height="28">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" height="28">
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS" height="28">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" height="28">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" height="28">
+</p>
+
+**Mobile & desktop**
+
+<p>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" height="28">
+  <img src="https://img.shields.io/badge/Expo-1C2024?style=flat-square&logo=expo&logoColor=white" alt="Expo" height="28">
+  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" height="28">
+</p>
+
+**Design systems & testing**
+
+<p>
+  <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white" alt="Storybook" height="28">
+  <img src="https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" alt="Testing Library" height="28">
+  <img src="https://img.shields.io/badge/Vitest-1B1B1F?style=flat-square&logo=vitest&logoColor=00FF74" alt="Vitest" height="28">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" height="28">
+  <img src="https://img.shields.io/badge/Design%20tokens-2E3340?style=flat-square" alt="Design tokens" height="28">
+</p>
+
+**Tooling**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" height="28">
+  <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" height="28">
+  <img src="https://img.shields.io/badge/Turborepo-FF1E56?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo" height="28">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" height="28">
+  <img src="https://img.shields.io/badge/semantic--release-494949?style=flat-square&logo=semanticrelease&logoColor=white" alt="semantic-release" height="28">
+  <img src="https://img.shields.io/badge/VS%20Code%20API-007ACC?style=flat-square" alt="VS Code API" height="28">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" height="28">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" height="28">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" height="28">
+</p>
+
+## 📡 Telemetry
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=felipevlourenco&amp;show_icons=true&amp;count_private=true&amp;border_radius=14&amp;bg_color=15171d&amp;title_color=ef7a4f&amp;text_color=e6e8ee&amp;icon_color=ef7a4f&amp;ring_color=ef7a4f&amp;border_color=2e3340">
+  <img src="https://github-stats-extended.vercel.app/api?username=felipevlourenco&amp;show_icons=true&amp;count_private=true&amp;border_radius=14&amp;bg_color=ffffff&amp;title_color=c2410c&amp;text_color=1b1e26&amp;icon_color=c2410c&amp;ring_color=c2410c&amp;border_color=dfe2e8" width="100%" alt="GitHub stats: stars, commits, pull requests and contributions">
+</picture>
+
+</td>
+<td width="45%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=felipevlourenco&amp;layout=compact&amp;langs_count=6&amp;border_radius=14&amp;bg_color=15171d&amp;title_color=ef7a4f&amp;text_color=e6e8ee&amp;border_color=2e3340">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=felipevlourenco&amp;layout=compact&amp;langs_count=6&amp;border_radius=14&amp;bg_color=ffffff&amp;title_color=c2410c&amp;text_color=1b1e26&amp;border_color=dfe2e8" width="100%" alt="Most used languages across my repositories">
+</picture>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=felipevlourenco&amp;border_radius=14&amp;background=15171d&amp;border=2e3340&amp;stroke=2e3340&amp;ring=ef7a4f&amp;fire=ef7a4f&amp;currStreakNum=e6e8ee&amp;sideNums=e6e8ee&amp;currStreakLabel=ef7a4f&amp;sideLabels=8a90a0&amp;dates=8a90a0">
+  <img src="https://streak-stats.demolab.com/?user=felipevlourenco&amp;border_radius=14&amp;background=ffffff&amp;border=dfe2e8&amp;stroke=dfe2e8&amp;ring=c2410c&amp;fire=c2410c&amp;currStreakNum=1b1e26&amp;sideNums=1b1e26&amp;currStreakLabel=c2410c&amp;sideLabels=5c6273&amp;dates=5c6273" width="70%" alt="Contribution streak: total contributions, current streak and longest streak">
+</picture>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipevlourenco/felipevlourenco/output/snake-dark.svg">
