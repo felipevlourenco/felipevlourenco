@@ -3,11 +3,29 @@
   <img src="assets/hero-light.svg" width="100%" alt="Felipe Villela Lourenço, senior frontend engineer in Haarlem. Builds React, Next.js and React Native apps, component libraries and editor tools.">
 </picture>
 
-I'm a frontend engineer in Haarlem, originally from Brazil. I've built web and mobile products at Studocu, Worldline, Countr POS and Samsung partner SiDi, and in my own time I build the tools I want to use: design systems, VS Code extensions and small Mac apps.
+I'm a frontend engineer in Haarlem, originally from Brazil. I've built web and mobile products at Studocu, Worldline, Countr POS and Samsung partner SiDi, and in my own time I build the tools I want to use: design systems, VS Code extensions, and mobile and Mac apps.
 
-[LinkedIn](https://www.linkedin.com/in/felipe-villela-lourenco) &nbsp;&nbsp; [Tintora on npm](https://www.npmjs.com/package/tintora) &nbsp;&nbsp; [Jiggle](https://felipevlourenco.github.io/jiggle/)
+[LinkedIn](https://www.linkedin.com/in/felipe-villela-lourenco) &nbsp;&nbsp; [Meatlas](https://apps.apple.com/us/app/meatlas/id6838325387) &nbsp;&nbsp; [Jiggle](https://felipevlourenco.github.io/jiggle/) &nbsp;&nbsp; [Tintora on npm](https://www.npmjs.com/package/tintora)
 
 ## 🚀 Shipped
+
+### <img src="assets/meatlas/icon.png" width="28" height="28" align="top" alt=""> Meatlas &nbsp;<sup>v1.2.0</sup>
+
+Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on interactive cut maps for Brazil, the Netherlands, the US, France, the UK and Spain, with local names, cooking guides with timers, recipes, and the equivalent cut in another country, so you can find picanha in Amsterdam. Works offline, in four languages, with no accounts, ads or tracking. React Native and Expo.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/meatlas/screens-dark.png">
+  <img src="assets/meatlas/screens-light.png" width="100%" alt="Meatlas screens: the beef cut map, the Ribeye page, a cooking guide with a running timer, and search for cheap slow stew">
+</picture>
+
+**New in 1.2:** a barbecue planner for how much meat to buy, travel mode for what to ask for abroad, and side-by-side cut comparisons, even across countries.
+
+<a href="https://apps.apple.com/us/app/meatlas/id6838325387">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/white/en-us?size=250x83">
+    <img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" height="44" alt="Download Meatlas on the App Store">
+  </picture>
+</a>
 
 ### [Jiggle](https://github.com/felipevlourenco/jiggle)
 
