@@ -26,12 +26,7 @@ Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on
 
 Rearrange your iPhone or iPad home screen from your Mac. Jiggle shows a live preview of the phone's home screen, sorts it alphabetically, by App Store category or by icon colour, and backs everything up before it touches the phone. Electron, React and TypeScript.
 
-<a href="https://github.com/felipevlourenco/jiggle">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipevlourenco/jiggle/main/docs/screens/organize-dark.png">
-    <img src="https://raw.githubusercontent.com/felipevlourenco/jiggle/main/docs/screens/organize-light.png" width="100%" alt="Jiggle's Organize view: a before and after preview of an iPhone home screen sorted by category">
-  </picture>
-</a>
+<a href="https://github.com/felipevlourenco/jiggle"><img src="assets/jiggle-organize.gif" width="100%" alt="Jiggle in use: picking Category and then Color sorting, with a before and after preview of the iPhone home screen"></a>
 
 [Website](https://felipevlourenco.github.io/jiggle/) &nbsp;&nbsp; [Download](https://github.com/felipevlourenco/jiggle/releases/latest)
 
