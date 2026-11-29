@@ -22,11 +22,16 @@ Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on
 
 <a href="https://apps.apple.com/us/app/meatlas/id6838325387"><img src="assets/meatlas/app-store-badge.png" height="44" alt="Download Meatlas on the App Store"></a>
 
-### [Jiggle](https://github.com/felipevlourenco/jiggle)
+### [Jiggle](https://github.com/felipevlourenco/jiggle) &nbsp;<sup>v0.5.0</sup>
 
 Rearrange your iPhone or iPad home screen from your Mac. Jiggle shows a live preview of the phone's home screen, sorts it alphabetically, by App Store category or by icon colour, and backs everything up before it touches the phone. Electron, React and TypeScript.
 
-<a href="https://github.com/felipevlourenco/jiggle"><img src="assets/jiggle-organize.gif" width="100%" alt="Jiggle in use: picking Category and then Color sorting, with a before and after preview of the iPhone home screen"></a>
+<a href="https://github.com/felipevlourenco/jiggle">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/jiggle-color-dark.gif">
+    <img src="assets/jiggle-color-light.gif" width="100%" alt="Jiggle sorting an iPhone home screen by colour: each colour gets its own page, from reds to purples, with a before and after preview">
+  </picture>
+</a>
 
 [Website](https://felipevlourenco.github.io/jiggle/) &nbsp;&nbsp; [Download](https://github.com/felipevlourenco/jiggle/releases/latest)
 
