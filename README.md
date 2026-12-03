@@ -9,7 +9,7 @@ I'm a frontend engineer in Haarlem, originally from Brazil. I've built web and m
 
 ## 🚀 Shipped
 
-### <img src="assets/meatlas/icon.png" width="28" height="28" align="top" alt=""> Meatlas &nbsp;<sup>v1.2.0</sup>
+### <img src="assets/meatlas/icon.png" width="28" height="28" align="top" alt=""> Meatlas &nbsp;<sup>v1.3.0</sup>
 
 Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on interactive cut maps for Brazil, the Netherlands, the US, France, the UK and Spain, with local names, cooking guides with timers, recipes, and the equivalent cut in another country, so you can find picanha in Amsterdam. Works offline, in four languages, with no accounts, ads or tracking. React Native and Expo.
 
@@ -18,11 +18,9 @@ Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on
   <img src="assets/meatlas/screens-light.png" width="100%" alt="Meatlas screens: the beef cut map, the Ribeye page, a cooking guide with a running timer, and search for cheap slow stew">
 </picture>
 
-**New in 1.2:** a barbecue planner for how much meat to buy, travel mode for what to ask for abroad, and side-by-side cut comparisons, even across countries.
-
 <a href="https://apps.apple.com/us/app/meatlas/id6838325387"><img src="assets/meatlas/app-store-badge.png" height="44" alt="Download Meatlas on the App Store"></a>
 
-### [Jiggle](https://github.com/felipevlourenco/jiggle) &nbsp;<sup>v0.5.0</sup>
+### [Jiggle](https://github.com/felipevlourenco/jiggle) &nbsp;<sup>v0.6.0</sup>
 
 Rearrange your iPhone or iPad home screen from your Mac. Jiggle shows a live preview of the phone's home screen, sorts it alphabetically, by App Store category or by icon colour, and backs everything up before it touches the phone. Electron, React and TypeScript.
 
