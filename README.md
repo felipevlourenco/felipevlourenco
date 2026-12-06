@@ -11,7 +11,7 @@ I'm a frontend engineer in Haarlem, originally from Brazil. I've built web and m
 
 ### <img src="assets/meatlas/icon.png" width="28" height="28" align="top" alt=""> Meatlas &nbsp;<sup>v1.3.0</sup>
 
-Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on interactive cut maps for Brazil, the Netherlands, the US, France, the UK and Spain, with local names, cooking guides with timers, recipes, and the equivalent cut in another country, so you can find picanha in Amsterdam. Works offline, in four languages, with no accounts, ads or tracking. React Native and Expo.
+Know your cut of meat, wherever you shop. Meatlas puts beef, pork and chicken on interactive cut maps for Brazil, the Netherlands, the US, France, the UK and Spain, with local names, cooking guides with timers, recipes, and the equivalent cut in another country, so you can find picanha in Amsterdam. Works offline, in four languages, with no accounts, ads or tracking. An iPhone app built with React Native and Expo.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/meatlas/screens-dark.png">
@@ -50,7 +50,7 @@ A lightweight, glassy, dark-first React component library. Accessible by default
   </picture>
 </a>
 
-`pnpm add tintora` &nbsp; [Storybook](https://felipevlourenco.github.io/tintora/)
+`pnpm add tintora` &nbsp; [Storybook](https://felipevlourenco.github.io/tintora/) &nbsp; [![npm downloads](https://img.shields.io/npm/dm/tintora?style=flat-square&color=2e3340)](https://www.npmjs.com/package/tintora)
 
 </td>
 <td width="50%" valign="top">
@@ -66,7 +66,7 @@ A lightweight, glassy, dark-first React component library. Accessible by default
   </picture>
 </a>
 
-`pnpm add dark-glass` &nbsp; [Storybook](https://felipevlourenco.github.io/dark-glass/)
+`pnpm add dark-glass` &nbsp; [Storybook](https://felipevlourenco.github.io/dark-glass/) &nbsp; [![npm downloads](https://img.shields.io/npm/dm/dark-glass?style=flat-square&color=2e3340)](https://www.npmjs.com/package/dark-glass)
 
 </td>
 </tr>
