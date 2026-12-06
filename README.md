@@ -191,8 +191,8 @@ Four small extensions for frontend work, all about seeing what's behind a name w
 <td width="55%" valign="top">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=felipevlourenco&amp;show_icons=true&amp;count_private=true&amp;border_radius=14&amp;bg_color=15171d&amp;title_color=ef7a4f&amp;text_color=e6e8ee&amp;icon_color=ef7a4f&amp;ring_color=ef7a4f&amp;border_color=2e3340">
-  <img src="https://github-stats-extended.vercel.app/api?username=felipevlourenco&amp;show_icons=true&amp;count_private=true&amp;border_radius=14&amp;bg_color=ffffff&amp;title_color=c2410c&amp;text_color=1b1e26&amp;icon_color=c2410c&amp;ring_color=c2410c&amp;border_color=dfe2e8" width="100%" alt="GitHub stats: stars, commits, pull requests and contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=felipevlourenco&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;border_radius=14&amp;bg_color=15171d&amp;title_color=ef7a4f&amp;text_color=e6e8ee&amp;icon_color=ef7a4f&amp;ring_color=ef7a4f&amp;border_color=2e3340">
+  <img src="https://github-stats-extended.vercel.app/api?username=felipevlourenco&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;border_radius=14&amp;bg_color=ffffff&amp;title_color=c2410c&amp;text_color=1b1e26&amp;icon_color=c2410c&amp;ring_color=c2410c&amp;border_color=dfe2e8" width="100%" alt="GitHub stats: stars, commits, pull requests and contributions">
 </picture>
 
 </td>
