@@ -127,12 +127,6 @@ Four small extensions for frontend work, all about seeing what's behind a name w
 </tr>
 </table>
 
-## 🧪 Smaller builds
-
-- **[Funda listing app](https://github.com/felipevlourenco/funda-listing-app)**: homes for sale with photo carousels and maps, in Nuxt 4 with a server-side API proxy. [Live demo](https://funda-listing-app.vercel.app/)
-- **[NASA Scout](https://github.com/felipevlourenco/nasa-angular)**: a near-Earth-object table and contact form in Angular with signals, AG Grid and PrimeNG.
-- **[React Native playground](https://github.com/felipevlourenco/react-native-playground)**: Expo SDK 57 with Expo Router, Reanimated 4 and the React Compiler.
-
 ## 🧰 Toolbox
 
 **Web**
