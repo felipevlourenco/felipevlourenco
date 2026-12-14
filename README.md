@@ -33,6 +33,16 @@ Rearrange your iPhone or iPad home screen from your Mac. Jiggle shows a live pre
 
 [Website](https://felipevlourenco.github.io/jiggle/) &nbsp;&nbsp; [Download](https://github.com/felipevlourenco/jiggle/releases/latest)
 
+### <img src="assets/tokko/icon.png" width="28" height="28" align="top" alt=""> [Tokko](https://github.com/felipevlourenco/tokko) &nbsp;<sup>v0.2.1</sup>
+
+See how much of your AI coding agents' rate limits is left, right from the macOS menu bar. Tokko shows the lowest `% left` across Claude Code, Codex, Cursor, Copilot, Gemini CLI and Grok, with one card per agent, each window's remaining quota and when it resets. Signed and notarized, with automatic updates. Swift and SwiftUI.
+
+<a href="https://github.com/felipevlourenco/tokko">
+  <img src="assets/tokko/popover.png" width="320" alt="Tokko popover with one card per agent: Claude Code, Codex, Grok, Gemini CLI, Copilot and Cursor, each with its remaining quota and reset time">
+</a>
+
+[Website](https://felipevlourenco.github.io/tokko/) &nbsp;&nbsp; [Download](https://github.com/felipevlourenco/tokko/releases/latest) &nbsp;&nbsp; `brew install --cask felipevlourenco/tokko/tokko`
+
 ## 📦 Component libraries
 
 <table>
