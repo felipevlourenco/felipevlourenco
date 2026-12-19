@@ -43,6 +43,16 @@ See how much of your AI coding agents' rate limits is left, right from the macOS
 
 [Website](https://felipevlourenco.github.io/tokko/) &nbsp;&nbsp; [Download](https://github.com/felipevlourenco/tokko/releases/latest) &nbsp;&nbsp; `brew install --cask felipevlourenco/tokko/tokko`
 
+### <img src="assets/granary/icon.png" width="28" height="28" align="top" alt=""> [Granary](https://github.com/felipevlourenco/granary) &nbsp;<sup>v0.8.0</sup>
+
+Offline personal finance for the Mac. Granary tracks income, expenses, accounts and investments in EUR, BRL and USD, compares budgets with what you actually spent, and keeps receipts and invoices as PDFs next to the transactions. Data stays on your Mac, in separate local profiles with backup and restore. Signed and notarized for Apple Silicon, in English and Brazilian Portuguese. Electron, Next.js, TypeScript and PGlite.
+
+<a href="https://felipevlourenco.github.io/granary/">
+  <img src="assets/granary/dashboard.webp" width="100%" alt="Granary dashboard with demo spending totals, category breakdowns and account balances">
+</a>
+
+[Website](https://felipevlourenco.github.io/granary/) &nbsp;&nbsp; [Download](https://felipevlourenco.github.io/granary/#download)
+
 ## 📦 Component libraries
 
 <table>
