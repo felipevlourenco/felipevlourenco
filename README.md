@@ -231,3 +231,7 @@ Four small extensions for frontend work, all about seeing what's behind a name w
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipevlourenco/felipevlourenco/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/felipevlourenco/felipevlourenco/output/snake-light.svg" width="100%" alt="My GitHub contribution graph, eaten by a snake">
 </picture>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=felipevlourenco&style=flat-square&color=ef7a4f&label=Profile+views" alt="Profile views">
+</p>
